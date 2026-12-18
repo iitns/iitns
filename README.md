@@ -20,20 +20,6 @@ GitHub에서 코드를 만들고 정리합니다.
   <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iitns&layout=compact&hide_border=true&theme=transparent">
 </picture>
 
-## 📊 GitHub Stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iitns&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=iitns&show_icons=true&hide_border=true&theme=transparent&title_color=0969da&text_color=24292f&icon_color=0969da">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=iitns&show_icons=true&hide_border=true&theme=transparent">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iitns&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=iitns&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=iitns&hide_border=true&background=00000000">
-</picture>
-
 ## 📈 Contribution Graph
 
 <picture>
